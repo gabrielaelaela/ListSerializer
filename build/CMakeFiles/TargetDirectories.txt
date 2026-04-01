@@ -1,0 +1,3 @@
+/home/gabriela/study/cxx/ListSerializer/build/CMakeFiles/ListSerializer.dir
+/home/gabriela/study/cxx/ListSerializer/build/CMakeFiles/edit_cache.dir
+/home/gabriela/study/cxx/ListSerializer/build/CMakeFiles/rebuild_cache.dir

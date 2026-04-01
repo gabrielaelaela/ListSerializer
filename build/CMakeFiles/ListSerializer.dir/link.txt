@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ListSerializer.dir/src/main.cpp.o CMakeFiles/ListSerializer.dir/src/ListSerializer.cpp.o -o ListSerializer 
